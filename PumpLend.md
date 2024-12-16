@@ -153,7 +153,7 @@ Bonding Curve 是一条描述代币价格与代币供应量关系的函数曲线
 - $a$：初始价格
 - $b$：指数增长率
 
-![Bonding Curve](imgs/bonding_curve.png)
+![Bonding Curve](https://github.com/ChainRex/pumplend/raw/main/imgs/bonding_curve.png)
 
 当代币供给从 $x_0$ 增长 $\Delta x$ 到 $x_1=x_0+\Delta x$, 所需要的资金量为
 
